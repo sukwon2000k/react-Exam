@@ -1,0 +1,171 @@
+.app-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+  padding: 18px;
+  color: var(--text-color);
+  background: var(--page-background);
+  isolation: isolate;
+}
+
+.app-shell::before,
+.app-shell::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.82fr) minmax(0, 2.35fr) minmax(250px, 1fr);
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  gap: 18px;
+}
+
+.main-area {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  scroll-padding: 20px;
+}
+
+.right-area {
+  display: grid;
+  align-content: start;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  gap: 18px;
+}
+
+.main-area::-webkit-scrollbar {
+  width: 10px;
+}
+
+.main-area::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: var(--scrollbar-track);
+}
+
+.main-area::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: var(--scrollbar-thumb);
+  background-clip: padding-box;
+}
+
+.main-area::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+  background-clip: padding-box;
+}
+
+@media (max-width: 1100px) {
+  .layout-grid {
+    grid-template-columns: 180px minmax(0, 1fr) 230px;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 960px) {
+  html,
+  body,
+  #root {
+    height: auto;
+  }
+
+  body {
+    overflow: auto;
+  }
+
+  .app-shell {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    padding: 14px;
+  }
+
+  .layout-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
+  }
+
+  .main-area,
+  .right-area {
+    height: auto;
+    overflow: visible;
+  }
+}
+
+/* 좌우 패널은 고정하고, 가운데 커뮤니티만 흐르게 하는 3열 게시판 레이아웃. */
+.app-shell {
+  padding: 16px;
+}
+
+.layout-grid {
+  grid-template-columns: 208px minmax(0, 1fr) 304px;
+  gap: 16px;
+}
+
+.main-area {
+  padding: 18px;
+}
+
+.right-area {
+  gap: 16px;
+}
+
+@media (max-width: 1160px) {
+  .layout-grid {
+    grid-template-columns: 190px minmax(0, 1fr) 270px;
+  }
+}
+
+/* Forum-like three column rhythm */
+.layout-grid {
+  grid-template-columns: 208px minmax(0, 1fr) 288px;
+  gap: 16px;
+}
+
+.main-area {
+  padding: 18px;
+}
+
+.right-area {
+  border: 0;
+  padding: 0;
+  overflow-y: auto;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.right-area::-webkit-scrollbar {
+  width: 8px;
+}
+
+.right-area::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: transparent;
+}
+
+.right-area::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--scrollbar-thumb);
+}
+
+@media (max-width: 1200px) {
+  .layout-grid {
+    grid-template-columns: 188px minmax(0, 1fr) 250px;
+  }
+}

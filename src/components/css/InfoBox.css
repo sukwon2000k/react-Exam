@@ -1,0 +1,19 @@
+.info-box {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px 12px;
+}
+
+.info-box dt,
+.info-box dd {
+  margin: 0;
+  border: 1px solid var(--panel-soft-border);
+  border-radius: 12px;
+  padding: 10px;
+  background: var(--panel-strong-background);
+}
+
+.info-box dt {
+  color: var(--heading-color);
+  font-weight: 800;
+}

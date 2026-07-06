@@ -1,0 +1,145 @@
+.sidebar-area {
+  align-self: stretch;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.sidebar-area h2 {
+  margin-bottom: 16px;
+}
+
+.sidebar-nav {
+  margin-bottom: 18px;
+}
+
+.sidebar-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar-category-link {
+  position: relative;
+  display: block;
+  border-radius: 14px;
+  padding: 9px 12px 9px 28px;
+  color: var(--muted-color);
+  line-height: 1.35;
+  text-decoration: none;
+  text-underline-offset: 5px;
+  transition:
+    color 160ms ease,
+    background 160ms ease,
+    transform 160ms ease;
+}
+
+.sidebar-category-link::before {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--panel-soft-border);
+  transform: translateY(-50%);
+  content: "";
+}
+
+.sidebar-category-link:hover,
+.sidebar-category-link:focus-visible,
+.sidebar-category-link[aria-current="page"] {
+  color: var(--heading-color);
+  background: var(--accent-soft-color);
+  font-weight: 820;
+  outline: none;
+}
+
+.sidebar-category-link:hover::before,
+.sidebar-category-link:focus-visible::before,
+.sidebar-category-link[aria-current="page"]::before {
+  background: var(--accent-color);
+  box-shadow: 0 0 0 4px var(--accent-soft-color);
+}
+
+.sidebar-area .section-box {
+  padding: 14px;
+  font-size: 14px;
+}
+
+@media (max-width: 960px) {
+  .sidebar-area {
+    height: auto;
+    overflow: visible;
+  }
+
+  .sidebar-category-list {
+    flex-flow: row wrap;
+  }
+
+  .sidebar-category-link {
+    padding: 9px 12px 9px 26px;
+  }
+}
+
+/* 사이드바는 버튼이 아니라 텍스트 목차처럼 보이게 정리. */
+.sidebar-area {
+  padding: 18px 16px;
+}
+
+.sidebar-area h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.sidebar-category-list {
+  gap: 3px;
+}
+
+.sidebar-category-link {
+  border-radius: 10px;
+  padding: 8px 8px 8px 24px;
+  font-size: 14px;
+}
+
+.sidebar-category-link::before {
+  left: 8px;
+  width: 5px;
+  height: 5px;
+}
+
+.sidebar-category-link:hover,
+.sidebar-category-link:focus-visible,
+.sidebar-category-link[aria-current="page"] {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.sidebar-area .section-box {
+  border-radius: 18px;
+  padding: 13px;
+}
+
+/* Text-first board navigation */
+.sidebar-area {
+  border-radius: 24px;
+  padding: 18px;
+}
+
+.sidebar-area h2 {
+  font-size: 18px;
+}
+
+.sidebar-category-link {
+  border-radius: 12px;
+  padding-block: 8px;
+  font-size: 14px;
+}
+
+.sidebar-area .section-box {
+  border-radius: 18px;
+}

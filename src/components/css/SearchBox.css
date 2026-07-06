@@ -1,0 +1,201 @@
+.search-area {
+  position: relative;
+  z-index: 200;
+  overflow: visible;
+  padding: 10px;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) auto auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.search-form input {
+  min-width: 0;
+  flex: 1;
+}
+
+.primary-action-button,
+.secondary-action-button {
+  white-space: nowrap;
+}
+
+.search-suggestion-box {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  left: 0;
+  z-index: 1000;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px;
+  background: var(--panel-strong-background);
+  box-shadow:
+    0 28px 80px var(--shadow-strong-color),
+    0 0 0 1px var(--panel-soft-border),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.search-suggestion-box .section-box {
+  margin-bottom: 0;
+  padding: 12px;
+}
+
+.search-suggestion-box h3 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.search-suggestion-box ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.search-suggestion-box li {
+  margin: 0;
+}
+
+.keyword-text-button {
+  font-size: 13px;
+}
+
+.search-close-button {
+  grid-column: 1 / -1;
+  justify-self: end;
+  color: var(--muted-color);
+}
+
+@media (max-width: 1160px) {
+  .search-form {
+    grid-template-columns: minmax(220px, 1fr) auto auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .search-form,
+  .search-suggestion-box {
+    grid-template-columns: 1fr;
+  }
+
+  .search-suggestion-box {
+    position: static;
+    margin-top: 8px;
+  }
+}
+
+/* 검색은 모든 페이지 공통 도구이므로 Header 위에서 확실히 떠야 한다. */
+.search-area {
+  z-index: 650;
+  padding: 8px;
+}
+
+.search-form {
+  grid-template-columns: minmax(220px, 1fr) auto auto;
+  gap: 7px;
+}
+
+.search-form input {
+  height: 40px;
+  border-radius: 14px;
+}
+
+.search-form .primary-action-button,
+.search-form .secondary-action-button {
+  min-height: 40px;
+  border-radius: 13px;
+  padding-inline: 14px;
+}
+
+.search-suggestion-box {
+  right: auto;
+  left: 50%;
+  z-index: 5000;
+  width: min(640px, calc(100vw - 44px));
+  border-radius: 22px;
+  padding: 14px;
+  transform: translateX(-50%);
+}
+
+.search-suggestion-box .section-box {
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.keyword-text-button {
+  color: var(--muted-color);
+  font-weight: 760;
+}
+
+.keyword-text-button:hover,
+.keyword-text-button:focus-visible {
+  color: var(--heading-color);
+}
+
+.search-close-button {
+  justify-self: end;
+  font-size: 13px;
+}
+
+@media (max-width: 720px) {
+  .search-suggestion-box {
+    position: static;
+    width: auto;
+    transform: none;
+  }
+}
+
+/* Search is the main community utility, so keep it visible and layered */
+.search-area {
+  border-radius: 20px;
+  padding: 7px;
+  box-shadow: 0 12px 34px var(--shadow-color), inset 0 1px 0 var(--inner-highlight);
+}
+
+.search-form {
+  grid-template-columns: minmax(180px, 1fr) auto auto;
+  gap: 7px;
+}
+
+.search-form input {
+  min-height: 38px;
+  border-radius: 999px;
+  padding: 9px 14px;
+}
+
+.search-form .primary-action-button,
+.search-form .secondary-action-button {
+  min-height: 38px;
+  padding-inline: 14px;
+}
+
+.search-suggestion-box {
+  right: auto;
+  left: 50%;
+  width: min(640px, calc(100vw - 44px));
+  transform: translateX(-50%);
+  border-radius: 22px;
+}
+
+.search-suggestion-box .section-box {
+  border-radius: 18px;
+}
+
+.keyword-text-button {
+  padding: 1px 0;
+  font-size: 13px;
+}
+
+@media (max-width: 720px) {
+  .search-suggestion-box {
+    left: auto;
+    width: 100%;
+    transform: none;
+  }
+}

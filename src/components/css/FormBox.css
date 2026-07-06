@@ -1,0 +1,30 @@
+.form-box {
+  display: grid;
+  overflow-x: auto;
+  gap: 12px;
+}
+
+.form-box label {
+  display: grid;
+  gap: 5px;
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+.form-box textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.action-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.action-box button:nth-of-type(2) {
+  border-color: var(--danger-border);
+  color: var(--danger-text);
+  background: var(--danger-background);
+}

@@ -1,0 +1,221 @@
+.home-page .post-list-section {
+  position: relative;
+}
+
+.post-list-top-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--panel-soft-border);
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+}
+
+.post-list-title-area {
+  min-width: 0;
+}
+
+.post-list-title-area h2 {
+  margin-bottom: 6px;
+}
+
+.post-list-title-area p {
+  margin-bottom: 0;
+  color: var(--muted-color);
+}
+
+.post-list-control-area {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.write-post-link {
+  position: relative;
+  white-space: nowrap;
+}
+
+.write-post-link::before {
+  margin-right: 6px;
+  color: var(--accent-color);
+  content: "+";
+  font-weight: 950;
+}
+
+.sort-select-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--heading-color);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+.sort-select-label select {
+  width: 138px;
+  padding-block: 10px;
+}
+
+.board-filter-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid var(--panel-soft-border);
+  border-radius: 22px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  color: var(--muted-color);
+  background: var(--panel-strong-background);
+}
+
+.home-page .pagination-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--panel-soft-border);
+}
+
+.home-page .pagination-box .pagination-text-button {
+  min-width: 24px;
+  justify-content: center;
+}
+
+@media (max-width: 720px) {
+  .post-list-top-row,
+  .post-list-control-area {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .post-list-control-area {
+    width: 100%;
+  }
+
+  .sort-select-label {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sort-select-label select {
+    width: 100%;
+  }
+}
+
+/* 목록은 유명 게시판처럼 빠르게 훑을 수 있게, 상단 도구는 한 줄로 응축. */
+.home-page {
+  gap: 14px;
+}
+
+.home-hero {
+  padding: 22px 24px;
+}
+
+.home-hero h1 {
+  margin-bottom: 8px;
+}
+
+.post-list-section {
+  padding: 18px;
+}
+
+.post-list-top-row {
+  align-items: center;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+}
+
+.post-list-title-area p {
+  font-size: 14px;
+}
+
+.post-list-control-area {
+  gap: 18px;
+}
+
+.write-post-link {
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 860;
+}
+
+.sort-select-label {
+  gap: 9px;
+  font-size: 14px;
+}
+
+.sort-select-label select {
+  width: 128px;
+  height: 38px;
+  border-radius: 12px;
+  padding: 8px 11px;
+}
+
+.board-filter-notice {
+  border-radius: 16px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.home-page .pagination-box {
+  gap: 14px;
+  margin-top: 14px;
+  padding-top: 14px;
+}
+
+.home-page .pagination-box .pagination-text-button[aria-current="page"] {
+  color: var(--heading-color);
+}
+
+/* Feed controls follow the common community pattern: title left, action/sort right */
+.home-hero {
+  padding: 22px;
+}
+
+.home-hero h1 {
+  margin-bottom: 8px;
+}
+
+.post-list-section {
+  padding: 18px;
+}
+
+.post-list-top-row {
+  align-items: center;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+}
+
+.post-list-control-area {
+  gap: 14px;
+}
+
+.write-post-link {
+  color: var(--link-color);
+  font-size: 14px;
+}
+
+.sort-select-label {
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.sort-select-label select {
+  width: 126px;
+  min-height: 38px;
+  border-radius: 999px;
+  padding-block: 8px;
+}
+
+.board-filter-notice {
+  border-radius: 18px;
+  padding: 11px 13px;
+}

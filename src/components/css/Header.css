@@ -1,0 +1,237 @@
+.site-header {
+  position: relative;
+  z-index: 300;
+  display: grid;
+  grid-template-columns: minmax(172px, 0.7fr) minmax(300px, 1.5fr) minmax(290px, auto);
+  flex: 0 0 auto;
+  gap: 14px;
+  align-items: center;
+  overflow: visible;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+}
+
+.header-logo-area,
+.header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.header-logo-area {
+  flex-direction: column;
+  min-width: 0;
+}
+
+.logo-button {
+  width: fit-content;
+  min-width: 0;
+  color: var(--heading-color);
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  text-decoration: none;
+}
+
+.logo-button::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  box-shadow: 0 0 0 5px var(--accent-soft-color);
+  content: "";
+}
+
+.theme-caption {
+  margin: 0;
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.header-nav {
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+}
+
+.text-nav-button {
+  color: var(--muted-color);
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
+
+.text-nav-button:hover,
+.text-nav-button:focus-visible {
+  color: var(--heading-color);
+}
+
+.theme-toggle-button {
+  color: var(--link-color);
+}
+
+.theme-toggle-button::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  content: "";
+}
+
+@media (max-width: 1160px) {
+  .site-header {
+    grid-template-columns: minmax(150px, 0.8fr) minmax(260px, 1.2fr);
+  }
+
+  .header-nav {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    grid-template-columns: 1fr;
+  }
+
+  .header-nav {
+    gap: 10px 14px;
+  }
+}
+
+/* 전 페이지에서 검색이 들어와도 같은 높이와 리듬을 유지하는 Header. */
+.site-header {
+  grid-template-columns: minmax(155px, 200px) minmax(360px, 1fr) minmax(250px, max-content);
+  gap: 12px;
+  padding: 12px 14px;
+}
+
+.logo-button,
+.theme-toggle-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-button {
+  line-height: 1.1;
+}
+
+.logo-button::before,
+.theme-toggle-button::before {
+  display: inline-block;
+  flex: 0 0 auto;
+}
+
+.header-nav {
+  gap: 12px 16px;
+}
+
+.text-nav-button {
+  position: relative;
+  font-size: 13px;
+  font-weight: 820;
+}
+
+.text-nav-button::after {
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  opacity: 0;
+  transform: scaleX(0.7);
+  transition: opacity 150ms ease, transform 150ms ease;
+  content: "";
+}
+
+.text-nav-button:hover::after,
+.text-nav-button:focus-visible::after {
+  opacity: 0.7;
+  transform: scaleX(1);
+}
+
+@media (max-width: 1240px) {
+  .site-header {
+    grid-template-columns: minmax(150px, 0.8fr) minmax(330px, 1.4fr);
+  }
+
+  .header-nav {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Unified header for list, detail, write, edit and profile pages */
+.site-header {
+  grid-template-columns: minmax(150px, 0.66fr) minmax(360px, 1.72fr) minmax(238px, 0.9fr);
+  gap: 12px;
+  border-radius: 24px;
+  padding: 12px 14px;
+}
+
+.logo-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1;
+}
+
+.logo-button::before {
+  display: inline-block;
+  flex: 0 0 auto;
+}
+
+.theme-caption {
+  font-size: 11px;
+  opacity: 0.86;
+}
+
+.header-nav {
+  gap: 12px;
+}
+
+.text-nav-button {
+  position: relative;
+  color: var(--muted-color);
+  white-space: nowrap;
+}
+
+.text-nav-button::after {
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--accent-color);
+  opacity: 0;
+  transform: scaleX(0.72);
+  transition: opacity 160ms ease, transform 160ms ease;
+  content: "";
+}
+
+.text-nav-button:hover::after,
+.text-nav-button:focus-visible::after,
+.theme-toggle-button::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+@media (max-width: 1240px) {
+  .site-header {
+    grid-template-columns: minmax(150px, 0.7fr) minmax(310px, 1.45fr);
+  }
+
+  .header-nav {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+  }
+}

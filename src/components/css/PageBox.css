@@ -1,0 +1,33 @@
+.page-box,
+.section-box,
+.right-box {
+  margin-bottom: 14px;
+}
+
+.page-box:last-child,
+.section-box:last-child,
+.right-box:last-child {
+  margin-bottom: 0;
+}
+
+.page-header-box {
+  margin-bottom: 14px;
+  background: var(--panel-strong-background);
+}
+
+.section-box,
+.right-box {
+  overflow-x: auto;
+}
+
+.right-box ul,
+.right-box ol,
+.section-box ul,
+.section-box ol {
+  padding-left: 22px;
+}
+
+.right-box li,
+.section-box li {
+  margin-bottom: 8px;
+}

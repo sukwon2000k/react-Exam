@@ -1,0 +1,209 @@
+.board-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 9px;
+  background: transparent;
+}
+
+.board-table th,
+.board-table td {
+  border: 0;
+  padding: 13px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.board-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  color: var(--muted-color);
+  background: var(--table-header-background);
+  backdrop-filter: blur(12px);
+  font-size: 13px;
+  font-weight: 820;
+}
+
+.board-table th:first-child {
+  border-radius: 18px 0 0 18px;
+}
+
+.board-table th:last-child {
+  border-radius: 0 18px 18px 0;
+}
+
+.board-table td {
+  border-top: 1px solid var(--panel-soft-border);
+  border-bottom: 1px solid var(--panel-soft-border);
+  color: var(--text-color);
+  background: var(--table-row-background);
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+.board-table td:first-child {
+  border-left: 1px solid var(--panel-soft-border);
+  border-radius: 18px 0 0 18px;
+}
+
+.board-table td:last-child {
+  border-right: 1px solid var(--panel-soft-border);
+  border-radius: 0 18px 18px 0;
+}
+
+.board-table tr:hover td {
+  border-color: var(--accent-color);
+  background: var(--panel-hover-background);
+  transform: translateY(-1px);
+}
+
+.board-table a {
+  color: var(--link-color);
+  font-weight: 880;
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+
+.board-table a:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+}
+
+.board-table td:nth-child(1),
+.board-table td:nth-child(4),
+.board-table td:nth-child(5),
+.board-table td:nth-child(6),
+.board-table td:nth-child(7) {
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.board-table td:nth-child(2) {
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 820;
+}
+
+@media (max-width: 720px) {
+  .board-table {
+    min-width: 680px;
+  }
+}
+
+/* 두꺼운 카드 목록보다 실제 커뮤니티에 가까운 고밀도 soft-table. */
+.board-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid var(--panel-soft-border);
+  border-radius: 18px;
+  background: var(--panel-strong-background);
+}
+
+.board-table th,
+.board-table td {
+  padding: 12px 11px;
+  border-bottom: 1px solid var(--panel-soft-border);
+}
+
+.board-table th {
+  top: -18px;
+  border-radius: 0 !important;
+  background: var(--table-header-background);
+  font-size: 12px;
+  letter-spacing: -0.01em;
+}
+
+.board-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.board-table td,
+.board-table td:first-child,
+.board-table td:last-child {
+  border-top: 0;
+  border-right: 0;
+  border-left: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.board-table tr:hover td {
+  border-color: var(--panel-soft-border);
+  background: var(--panel-hover-background);
+  transform: none;
+}
+
+.board-table td:nth-child(1),
+.board-table td:nth-child(4),
+.board-table td:nth-child(5),
+.board-table td:nth-child(6),
+.board-table td:nth-child(7) {
+  font-size: 13px;
+}
+
+.board-table td:nth-child(2) {
+  font-size: 13px;
+}
+
+.board-table td:nth-child(3) {
+  min-width: 240px;
+}
+
+.board-table td:nth-child(3) span {
+  color: var(--accent-color);
+  font-size: 13px;
+  font-weight: 820;
+}
+
+/* Compact list density inspired by classic Korean boards, with modern hover states */
+.board-table {
+  border-spacing: 0 7px;
+  font-size: 14px;
+}
+
+.board-table th,
+.board-table td {
+  padding: 11px 12px;
+}
+
+.board-table th {
+  font-size: 12px;
+  letter-spacing: -0.01em;
+}
+
+.board-table td:nth-child(1) {
+  width: 54px;
+}
+
+.board-table td:nth-child(2) {
+  width: 82px;
+}
+
+.board-table td:nth-child(3) {
+  width: 100%;
+}
+
+.board-table td:nth-child(4),
+.board-table td:nth-child(5),
+.board-table td:nth-child(6),
+.board-table td:nth-child(7) {
+  white-space: nowrap;
+}
+
+.board-table td:nth-child(2) {
+  color: var(--link-color);
+}
+
+.board-table td:nth-child(3) span {
+  margin-left: 5px;
+  color: var(--accent-color);
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.board-table tr:hover td {
+  transform: none;
+}
